@@ -4108,6 +4108,7 @@ export const ar: TranslationResources = {
           edit: "تعديل المتغير",
           value: "القيمة",
           nameTaken: "يوجد متغير بهذا الاسم بالفعل",
+          nameHasEquals: "لا يمكن أن يحتوي الاسم على =",
           empty: "فارغ",
           editItem: "تعديل",
           removeMessage: "لن تحصل الوكلاء الجدد على هذا المتغير",
