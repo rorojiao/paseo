@@ -1,0 +1,33 @@
+
+ RUN  v3.2.7 /tmp/paseo-focus-host/coretest
+
+ ❯ upstream.test.mjs (9 tests | 1 failed) 48ms
+   ✓ groupPluginSidebarItems > coalesces the same plugin contribution across hosts 2ms
+   ✓ groupPluginSidebarItems > keeps different contribution ids separate 0ms
+   ✓ groupPluginSidebarItems > keeps a legacy addSidebarItem as its own kind, with its icon, in the header only 1ms
+   ✓ groupPluginSidebarItems > groups only the requested section 0ms
+   ✓ selectPluginSidebarTarget > prefers the current route's host 0ms
+   × selectPluginSidebarTarget > with preferRemembered, keeps the host picked on the plugin's screen over the route's 42ms
+     → expected 'host-b' to be 'host-a' // Object.is equality
+   ✓ selectPluginSidebarTarget > scopes footer presentation and rendering to the route host before the remembered host 0ms
+   ✓ selectPluginSidebarTarget > carries the host picked on any of a plugin's screens to all its items, but not legacy rows 0ms
+   ✓ selectPluginSidebarTarget > keeps a legacy row's host under its own key 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  upstream.test.mjs > selectPluginSidebarTarget > with preferRemembered, keeps the host picked on the plugin's screen over the route's
+AssertionError: expected 'host-b' to be 'host-a' // Object.is equality
+
+Expected: "host-a"
+Received: "host-b"
+
+ ❯ upstream.test.mjs:192:86
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 passed (9)
+   Start at  07:16:23
+   Duration  793ms (transform 28ms, setup 0ms, collect 21ms, tests 48ms, environment 0ms, prepare 178ms)
+

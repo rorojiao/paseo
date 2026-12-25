@@ -1,0 +1,10 @@
+
+ RUN  v3.2.7 /tmp/paseo-focus-host/coretest
+
+ ✓ upstream.test.mjs (9 tests) 11ms
+
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+   Start at  07:16:36
+   Duration  513ms (transform 28ms, setup 0ms, collect 28ms, tests 11ms, environment 0ms, prepare 119ms)
+
